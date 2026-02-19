@@ -1,0 +1,496 @@
+/*** FONT-FAMILY **/
+.mont {font-family: Montserrat;}
+.venus {font-family: Venus;}
+.poppins {font-family: Poppins;}
+.ubuntu {font-family: Ubuntu;font-weight: 400;}
+.abh {font-family: 'Abhaya Libre', serif;}
+.bebas { font-family: Bebas Neue;}
+.texto{
+    font-size: 14pt!important; 
+}
+
+.btt1{
+background-color: #00ff27;
+    color: #000000;
+    padding: 1em 3em;
+    display: inline-block;
+    border-radius: 0.4em;
+    font-size: 22px;
+    line-height: 1;
+    font-weight: 600;
+	margin-top:20px!important;
+	margin-bottom:20px!important;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+    text-decoration: none;
+    text-align: center;
+	margin: 0 auto;}
+.lh35{line-height: 35px;}
+/*** CORES **/
+.camarelo{color:#eeff00}
+.cverde {color:#48b36d}
+.cverde {color:#38db74}
+.cbranco {color:white}
+.cpreto{color:black}
+.cazul{color:#002E58}
+.bazul{background:#170941}
+.couro{color:#DEB785}
+.bouro{background-color:#DEB785} 
+/** FOOTER **/
+
+.foot {
+    background: #000;
+    color: #fff;
+    width: 100%;
+    bottom: 0;
+    position: relative; 
+}
+.foot a{color:#fff;}
+.btn-whatsapp-pulse {
+    background: #25d366;
+    color: white;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 40px;
+    z-index: 99999999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 50%;
+    animation-name: pulse;
+    animation-duration: 3s;
+    animation-timing-function: ease-out;
+    animation-iteration-count: infinite;
+}
+
+/*FIX*/
+.columns {
+        margin: 0!important;
+    }
+    
+
+
+/*FIX*/
+/*CÓDIGO*/
+.linn {
+    background: url(../images/Ativo-15.png);
+    content: "";
+    width: 100%;
+    background-size: 100%;
+    height: 2px;
+}
+.db0{background: #fff;} 
+.db0-1{background: #000;margin-top:-1px} 
+.db1{background: #06775F;background-size:cover;}
+.db2 {background: url("../images/Ativo-12.png");background-size:cover;}
+.db3 {background:#fff;}
+.db4 {background: #002E58;}
+
+.db5 {background: #FF6905;}
+.db6 {background: #F3F3F3;}
+
+.db10 {
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.4);
+    width: 100%;
+    transform: none;
+    transform-origin: 50% 50% 0px;
+}
+.hidden-section {
+    opacity: 0;
+}
+
+.hidden-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+#reveal1 {display: none;}
+
+.db10 {
+    bottom: 0;
+    flex: none;
+    height: auto;
+    left: 50%;
+    position: fixed;
+    transform: translate(-50%);
+    width: 100%;
+    z-index: 9;
+}
+.image-container {
+    position: relative;
+    display: inline-block;
+  }
+
+  .image-container img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .image-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1; /* Garante que a sombra fique na frente */
+    pointer-events: none; /* Impede interferências com interações */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.7); /* Sombra frontal */
+  }
+
+article p {
+    text-align: left;
+}
+
+
+.center-block {margin: 0 auto;}
+.aro {    position: relative;
+    left: 0;
+    right: 0;
+    top: -60px;
+    margin: 0 auto;
+    margin-top: -30px;
+    margin-bottom: -90px;
+
+}
+
+
+.sca {
+    text-transform: scale;
+    transform: scale(1.3);
+    position: relative;
+    margin-top: -90px;
+}
+.clara{color:#F9B233}
+
+
+li:before {
+    background: url(../images/Ativo-11.png);
+    width: 20px;
+    height: 20px;
+    content: "";
+    background-size: cover;
+    display: inline-block;
+    /* margin-right: -20px; */
+    position: absolute;
+    left: 0px;
+    z-index: 9;
+    top: 0px;
+}
+
+.li1:before {
+     top: 20px!important;
+}
+
+
+.lineh {
+    background: url(../images/Ativo-11-1.png);
+    width: 4px;
+    top: 0;
+    left: 8px;
+    z-index: 0;
+    position: absolute;
+}
+
+
+.mrr {
+    display: block;
+    /* margin-left: 30px; */
+    margin-inline-start: 30px;
+}
+
+.section {
+    padding: 3rem 0rem!important;
+}
+
+.bxx{
+    box-shadow: #9b9b9b 4px 3px 7px 0px;
+    border-radius: 50px;
+}
+
+.is-gapless {padding-top:40px!important;}
+
+.article{ overflow: hidden; 
+
+    
+    margin-bottom: 10px!important;
+    max-height: 200px;
+
+}
+
+
+.avv {margin-bottom: -100px;}
+.nodp {display:none!important;}
+.nomb {display:block!important;}
+.av{margin-top: 1.5rem !important;}
+
+@media screen and (max-width: 1000px) {
+
+    .nomb {display:none!important;}
+    .nodp {display:block!important;} 
+
+
+}
+
+@media screen and (max-width: 480px) {
+
+
+    .faq{padding-bottom:200px!important;}
+    .visible {display: block!important;}
+
+
+
+
+
+    .aro {    position: relative;
+        left: 0;
+        right: 0;
+        top: -60px;
+        margin: 0 auto;
+        margin-top: -30px;
+        margin-bottom: -130px;
+    
+    }
+
+    .mt30 {margin-top: -30px;}
+    .av{margin-top: -50px !important;
+    }
+   
+    .is-gapless {padding-top:0px!important;}
+
+    .db1{background:url("../images/Ativo-2.png");background-size:cover;}
+   
+
+}
+
+
+.accordions .accordion .accordion-header .toggle {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    background-color: transparent!important;
+    border: none;
+    border-radius: 290486px;
+    display: inline-block;
+    flex-grow: 0;
+    flex-shrink: 0;
+    margin-left: .75em;
+    height: 50px;
+    width: 50px;
+    max-height: 50px;
+    max-width: 50px;
+    min-height: 20px;
+    min-width: 20px;
+    outline: 0;
+    position: relative;
+    vertical-align: top;
+}
+
+
+.accordions .accordion .accordion-header .toggle::before {
+    color: #fff;
+    display: block;
+    left: 0;
+    position: absolute;
+    top: 30%;
+    right: 0;
+    bottom: 0;
+    content: url(../images/Ativo-21-3.png)!important;
+}
+
+
+
+
+
+.accordions .accordion.is-active .accordion-header .toggle::before {
+    content: url('../images/Ativo-21-3-1.png')!important;
+}
+
+
+
+
+
+.db0-1 .accordions .accordion .accordion-header .toggle::before {
+     content: url("../images/set-1.png")!important;
+}
+
+.db0-1 .accordions .accordion.is-active .accordion-header .toggle::before {
+    content: url("../images/set-1-1.png")!important;
+}
+
+.accordions .accordion .accordion-header {
+    align-items: center;
+    background-color: #F3F3F3!important;
+    border-radius: 4px 4px 0 0;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    line-height: 1.25;
+    padding: .5em .75em;
+    position: relative;
+}
+
+
+
+.db0-1 .accordions .accordion .accordion-header {
+    align-items: center;
+    background-color: #000 !important;
+    border-radius: 4px 4px 0 0;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    line-height: 1.25;
+    padding: .5em .75em;
+    position: relative;
+}
+
+
+.accordions .accordion {
+    display: flex;
+    flex-direction: column;
+    background-color: #f3f3f3!important;
+    border-radius: 4px;
+    font-size: 1rem;
+    margin-top: 30px;
+    margin-bottom: 30px !important;
+}
+
+
+
+.db0-1 .accordions .accordion {
+    display: flex;
+    flex-direction: column;
+    background-color: #000 !important;
+    border-radius: 4px;
+    font-size: 1rem;
+    margin-top: 30px;
+    margin-bottom: 30px !important;
+}
+
+.accordions .accordion .accordion-header+.accordion-body {
+    overflow-y: hidden;
+    max-height: 0;
+    color: #4a4a4a;
+    border: 0px solid #dbdbdb!important;
+    border-radius: 4px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-top: none;
+    transition: max-height .2s ease;
+}
+
+
+.m1{margin-top: -1px;}
+
+
+
+#myProgress::-webkit-progress-bar {
+    background-color: #f3f3f3; /* Cor de fundo da barra */
+    border-radius: 10px; /* Borda arredondada */
+}
+
+/* Estilo para o valor da barra de progresso */
+#myProgress::-webkit-progress-value {
+    background-color: #e95d91; /* Cor do valor da barra (exemplo: verde) */
+    border-radius: 10px; /* Borda arredondada */
+}
+
+/* Para navegadores que não suportam o Webkit */
+#myProgress {
+    background-color: #f3f3f3;
+    border-radius: 10px;
+}
+
+.smartplayer-component {
+    background-color: rgb(0, 0, 0);
+    margin: 0px;
+    padding: 0px;
+    text-size-adjust: 100%;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: Inter;
+    max-width: 100%;
+    max-height: 100%;
+    --aspect-ratio: 9 / 16!important;
+    aspect-ratio: 9 / 16!important;
+    overflow: hidden;
+}
+
+
+.pp #myProgress::-webkit-progress-value {
+    background-color: #002E58; /* Cor do valor da barra (exemplo: verde) */
+    border-radius: 10px; /* Borda arredondada */
+}
+
+
+/** LINE VERTICAL **/
+
+@media screen and (min-width: 765px) and (max-width: 770px) {
+    .lineh {
+        height: 70%; /* Define a altura da linha para 80% dentro da faixa */
+    }
+}
+
+
+
+@media screen and (min-width: 691px) and (max-width: 755px) {
+    .lineh {
+        height: 81.5%; /* Define a altura da linha para 80% dentro da faixa */
+    }
+}
+
+
+
+@media screen and (min-width: 578px) and (max-width: 690px) {
+    .lineh {
+        height: 81.5%; /* Define a altura da linha para 80% dentro da faixa */
+    }
+}
+
+
+@media screen and (min-width: 480px) and (max-width: 577px) {
+    .lineh {
+        height: 80.5%; /* Define a altura da linha para 80% dentro da faixa */
+    }
+}
+
+@media screen and (min-width: 469px) and (max-width: 479px) {
+    .lineh {
+        height: 80.5%;
+     }
+}
+
+
+@media screen and (min-width: 390px) and (max-width: 468px) {
+    .lineh {
+        height: 79%; /* Define a altura da linha para 80% dentro da faixa */
+    }
+}
+
+@media screen and (min-width: 370px) and (max-width: 390px) {
+    .lineh {
+        height: 77%;
+     }
+}
+
+@media screen and (min-width: 350px) and (max-width: 370px) {
+    .lineh {
+        height: 77%;
+     }
+}
+
+
+@media screen and (min-width: 320px) and (max-width: 350px) {
+    .lineh {
+        height: 76%;
+     }
+}
